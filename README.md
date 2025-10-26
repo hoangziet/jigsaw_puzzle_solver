@@ -8,7 +8,9 @@ This project reconstructs shuffled image puzzles using deep features extracted f
 
 Ground truth:
 ```
-gt = [7, 10, 3, 12, 6, 1, 11, 5, 4, 9, 14, 0, 8, 13, 2]
+gt = [7, 10, 3, 12, 6,
+      1, 11, 5, 4, 9,
+      14, 0, 8, 13, 2]
 ```
 
 Visualization:
